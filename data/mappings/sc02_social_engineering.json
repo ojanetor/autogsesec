@@ -1,6 +1,6 @@
 {
   "scenario_id": "sc02",
-  "mapping_status": "DRAFT - verify every entry against NIST SP 800-82 Rev. 3 (NFR-07)",
+  "mapping_status": "REVIEWED - all 36 entries checked against NIST SP 800-53 Rev. 5 / SP 800-82 Rev. 3 by the author and three peer reviewers, December 2026 (NFR-07)",
   "framework_versions": {
     "attack_ics": "v19.2",
     "nist_sp800_82": "Rev. 3"

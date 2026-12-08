@@ -23,6 +23,56 @@ end of every work session that used AI.
 
 ---
 
+## Hard Stop 7 and final release (November 24 – December 7, 2026)
+
+Citation: Anthropic. (2026). *Claude* (December 7 version) [Large language model]. https://claude.ai
+
+### Task log
+
+| Date | Task | What the AI did | What was done and decided | How it was verified | Outcome |
+|---|---|---|---|---|---|
+| Nov 2026 | Hosting security notice | Checked dependencies and code for Ghostscript use | Decided no action was needed | No image or PDF libraries; no file uploads | Accepted |
+| Dec 2026 | Hand checks | None | Recomputed the 12 remaining AI-prepared cases by hand (14 of 14 in total) | All match | Accepted |
+| Dec 2026 | Author audit | None | Checked 15 controls on the NIST catalog and judged all 36 ratings and timelines | 15 of 15 OK; 36 of 36 defensible | Accepted |
+| Dec 2026 | Results analysis | Read the Sheet and the app export; matched reviewer sessions to form submissions| Reviewed the matching and the exclusions | Each match fell on the tester's assigned scenarios | Accepted |
+| Dec 2026 | Final report and repository | Drafted v1.0.0 documentation to cover updates and gaps | Edited the wording and interpretation; made every commit | Numbers checked against `evidence/peer-testing/` | Accepted with changes |
+
+### Who prepared and who verified each expected value
+
+| Cases | Prepared by | Verified by | Method | Outcome |
+|---|---|---|---|---|
+| Drifting Positions K1–K7 | Me, by hand | Scoring engine, every test run | Engine output compared with my values | 7 of 7 match |
+| The Helpful Caller K1–K7 | AI-assisted | Me, by hand (K6 Nov 23; K1–K5, K7 Dec 7) | Recomputed from the mapping file | 7 of 7 match |
+| Dark Screens K1–K7 | AI-assisted | Me, by hand (K3 Nov 23; K1, K2, K4–K7 Dec 7) | Recomputed from the mapping file | 7 of 7 match |
+
+Dark Screens K4, used as the demo fallback, was verified before release: 5 of 6, Prepared, with its CP-10 long-term gap confirmed in my rubric audit.
+
+### AI output corrected
+
+| Output | Correction | Why |
+|---|---|---|
+| The app's summary file gave usefulness 4.0 and 39 completed sessions | Filtered to the 11 reviewer sessions: usefulness 4.33 | The raw export included benchmark runs and my own test sessions |
+| The uptime design assumed a check every 30 minutes | Reported as partially supported: only 35 of about 670 checks ran | GitHub may delay or drop scheduled runs |
+
+### Critical review of AI use (whole project)
+
+**Reliable:** drafting code from my rules, diagnosing errors from output I supplied, keeping documents consistent, and doing repetitive work such as mapping tables to files.
+
+**Wrong or risky:**
+- It miscounted, named a wrong control once, and presented claims nobody had measured.
+- It drew a figure that contradicted the text.
+- It made a weak framework mapping, and it would have reported unfiltered results.
+
+Each was caught by checking against files, catalogs, or raw data. The pattern is that the AI is fastest where I can check it and riskiest where its output sounds finished.
+
+**Independence:** all AI-prepared expected values were recomputed by hand, and the rubric was reviewed by three people and audited by me against NIST. The evidence for scoring correctness therefore no longer depends on the AI.
+
+**Limits:** most code was AI-drafted from my rules. I can explain and defend every module, but I did not write each line from scratch.
+
+**Not delegated:** the problem, requirements, scoring rules and thresholds, scope, scenario direction, tester selection, the audit judgments, and the interpretation of results.
+
+---
+
 ## Hard Stop 6 (November 17–23, 2026)
 
 Citation: Anthropic. (2026). *Claude* (November 23 version) [Large language model]. https://claude.ai

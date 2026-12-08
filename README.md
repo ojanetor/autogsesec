@@ -247,19 +247,18 @@ autogsesec/
 
 ## Project status and known limitations
 
-**v0.6.0 (Hard Stop 6).**
+**v1.0.0 (final release, December 2026).**
 
 **Done:**
 - three scenarios end to end, with deterministic scoring and after-action reports;
-- 106 tests on SQLite and Postgres, including a migration check;
+- 106 tests on SQLite and Postgres, including a migration check; 21 of 21 known-answer cases, all recomputed by hand;
 - live deployment on Render Postgres, with the schema created by migrations;
 - before-and-after understanding and usefulness ratings, and report download;
-- clean-environment reproducibility pass (v0.5.0, [docs/reproducibility.md](docs/reproducibility.md)).
+- peer testing with five reviewers: 5 of 5 completed unassisted, usefulness 4.33 of 5, no defects ([evidence/peer-testing](evidence/peer-testing/README.md));
+- independent review of all 36 rubric entries (36 of 36 agreed) and an author audit against NIST SP 800-53 Rev. 5;
+- clean-environment reproducibility pass ([docs/reproducibility.md](docs/reproducibility.md)).
 
-**In progress (results after November 28):**
-- peer testing with four reviewers;
-- independent review of all 36 rubric entries;
-- uptime monitoring (GitHub Actions "uptime" workflow).
+**Known limits:** small reviewer group known to the author; availability checks were sparse (35 of 35 passed); about 30 s wake-up on free hosting.
 
 **Descoped:** the facilitator view (its rationale already appears in every report).
 

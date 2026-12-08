@@ -22,7 +22,7 @@ flowchart LR
 | `SECRET_KEY` | Render → Environment | generated random value (never in Git) |
 | `DATABASE_URL` | Render → Environment | Render Postgres **Internal** Database URL |
 | Build command | Render → Settings | `pip install -r requirements.txt` |
-| Start command | Render → Settings | `gunicorn app:app --workers 1` |
+| Start command | Render → Settings | `flask --app app db upgrade && gunicorn app:app --workers 1` |
 | Health check | Render → Settings | `/health` |
 | Python version | `.python-version` | 3.11 (Render reads this file) |
 

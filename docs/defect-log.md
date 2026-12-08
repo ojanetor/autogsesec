@@ -14,6 +14,12 @@ Threshold (NFR-04): zero critical and at most three minor defects open at the en
 | D-06 | HS5 | Unknown pages and expired forms showed bare default error pages | Minor | Manual check | Friendly 404, expired-form, and 500 pages; tests | Closed | I-22 |
 | D-07 | Nov 23 | Deploy failed after database recreation: start command entered as the build command | Major | Render deploy log | Build and start commands corrected; deploy succeeded | Closed | — |
 
-**Open at v0.6.0:** 0 critical, 0 major, 0 minor.
+**Open at v1.0.0:** 0 critical, 0 major, 0 minor. Peer testing (November 23 – December 7) found no defects.
 
-Defects found during peer testing (November 23–28) will be added from D-08, by tester ID only.
+Usability suggestions from reviewers (not defects; recorded as future work):
+
+| ID | Tester | Suggestion |
+|---|---|---|
+| U-01 | T2 | Show progress and add small illustrations |
+| U-02 | T1 | After a perfect score, the report page looked the same as the summary; make the difference clearer |
+| U-03 | T4 | Offer the report as a PDF instead of text |

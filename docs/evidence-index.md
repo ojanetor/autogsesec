@@ -1,8 +1,19 @@
-# Evidence Index — AutoGSESec v0.6.0
+# Evidence Index — AutoGSESec v1.0.0
 
 Every claim in the project reports maps to a file in `evidence/`. Times are UTC. Each run folder has a `manifest.json` with the exact commit, Python version, and package list.
 
-## Current release (v0.6.0, Hard Stop 6)
+## Final release (v1.0.0)
+
+| Criterion | Threshold | Evidence | Result |
+|---|---|---|---|
+| Unassisted completion (NFR-03) | ≥ 80% | `evidence/peer-testing/form-responses.csv` | PASS: 5 of 5 |
+| Usefulness (NFR-05) | Mean ≥ 4.0 | `evidence/peer-testing/reviewer-sessions.csv` | PASS: 4.33 (9 ratings) |
+| Rubric validity (NFR-07) | ≥ 30% independently checked | `evidence/peer-testing/form-responses.csv`, `author-audit.csv`, `control-check.csv` | PASS: 36 of 36 reviewed and agreed; author audit 36 of 36; 15 of 15 controls |
+| AI-prepared expected values | All rechecked | `evidence/peer-testing/hand-checks.csv` | PASS: 14 of 14 match |
+| Availability (NFR-02) | ≥ 95% | GitHub Actions "uptime" history | PARTIAL: 35 of 35 passed; only 35 of about 670 scheduled checks ran |
+| Defects (NFR-04) | 0 critical, ≤ 3 minor | `docs/defect-log.md` | PASS: 0 open |
+
+## v0.6.0 (Hard Stop 6)
 
 | Criterion | Threshold | Evidence | Result |
 |---|---|---|---|
@@ -46,10 +57,9 @@ Every claim in the project reports maps to a file in `evidence/`. Times are UTC.
 | Live site rejects bad requests (NFR-08) | 400, 404, 302 | `evidence/benchmarks/render-probes-20261026.txt` | PASS |
 | Production refuses to start without secret key or database | Clear startup error | configuration and security tests; first Render deploy | PASS |
 
-## Not yet demonstrated
+## Not demonstrated
 
-| Criterion | Threshold | Status |
-|---|---|---|
-| Rubric validity (NFR-07) | All 36 entries cite a verifiable control; 30% or more independently checked | Review of all 36 entries by three reviewers in progress; author audit after November 28 |
-| Usability, usefulness, availability (NFR-02, NFR-03, NFR-05) | 80% unassisted completion; usefulness 4.0/5 or more; 95% uptime | Peer testing November 23–28; uptime workflow running |
-| Defects (NFR-04) | 0 critical, at most 3 minor open | `docs/defect-log.md`: 0 open at v0.6.0; assessed after testing |
+| Claim | Why not |
+|---|---|
+| The tool improves real-world incident response | Not tested; would need a comparison group and follow-up |
+| Results generalize beyond these five reviewers | Small group known to the author |

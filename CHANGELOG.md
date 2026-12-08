@@ -5,6 +5,20 @@ Format based on Keep a Changelog; versions follow `vMAJOR.MINOR.PATCH` (see docs
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-07
+
+Final release: evaluation complete.
+
+### Added
+- `evidence/peer-testing/`: form responses, app export, reviewer sessions, author audit, control check, hand checks, and a results summary against the acceptance criteria
+- Final AI usage log section (Hard Stop 7)
+
+### Changed
+- The readiness rating now carries a qualification on the summary page, the report page, and the downloaded report: it shows agreement with this exercise's rubric, not an organization's overall preparedness
+- Rubric mapping status changed from DRAFT to REVIEWED after the author audit and peer review of all 36 entries
+- Known-answer file headers for sc02 and sc03 now disclose AI preparation and the hand recomputation
+- README, evidence index, risk log, defect log, runbook, and peer-testing guide updated for v1.0.0
+
 ## [0.6.0] - 2026-11-23
 
 Hard Stop 6: peer-testing release.

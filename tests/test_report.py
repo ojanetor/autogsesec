@@ -77,6 +77,7 @@ def test_report_page_shows_rating_controls_and_timelines():
     assert "Immediate (within 30 days)" in page
     assert "IR-6 Incident Reporting" in page
     assert "not a security assessment" in page
+    assert "does not measure your organization" in page
 
 
 def test_report_requires_a_finished_session():
