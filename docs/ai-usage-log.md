@@ -37,6 +37,16 @@ Citation: Anthropic. (2026). *Claude* (December 7 version) [Large language model
 | Dec 2026 | Results analysis | Read the Sheet and the app export; matched reviewer sessions to form submissions| Reviewed the matching and the exclusions | Each match fell on the tester's assigned scenarios | Accepted |
 | Dec 2026 | Final report and repository | Drafted v1.0.0 documentation to cover updates and gaps | Edited the wording and interpretation; made every commit | Numbers checked against `evidence/peer-testing/` | Accepted with changes |
 
+### Who prepared and who verified each expected value
+
+| Cases | Prepared by | Verified by | Method | Outcome |
+|---|---|---|---|---|
+| Drifting Positions K1–K7 | Me, by hand | Scoring engine, every test run | Engine output compared with my values | 7 of 7 match |
+| The Helpful Caller K1–K7 | AI-assisted | Me, by hand (K6 Nov 23; K1–K5, K7 Dec 7) | Recomputed from the mapping file | 7 of 7 match |
+| Dark Screens K1–K7 | AI-assisted | Me, by hand (K3 Nov 23; K1, K2, K4–K7 Dec 7) | Recomputed from the mapping file | 7 of 7 match |
+
+Dark Screens K4, used as the demo fallback, was verified before release: 5 of 6, Prepared, with its CP-10 long-term gap confirmed in my rubric audit.
+
 ### AI output corrected
 
 | Output | Correction | Why |

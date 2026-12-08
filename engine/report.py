@@ -118,6 +118,7 @@ def report_as_text(report, session_label):
         "Bands: Prepared 80% or above; Developing 50 to 79%; Unprepared below 50%",
         "This rating shows how closely your answers match this exercise's rubric.",
         "It does not measure your organization's overall preparedness.",
+        "",
         "RECOMMENDED CONTROLS",
     ]
     if report["recommendations"]:
