@@ -1,0 +1,24 @@
+{
+  "since_utc": "2026-11-23T00:00:00+00:00",
+  "exported_utc": "20261207T234820Z",
+  "sessions_started": 41,
+  "sessions_completed": 39,
+  "completion_rate": 0.951,
+  "usefulness_responses": 11,
+  "usefulness_mean": 4,
+  "usefulness_4_or_5": 7,
+  "pre_understanding_mean": 2.47,
+  "post_understanding_mean": 4,
+  "paired_change_responses": 11,
+  "paired_change_mean": 1.09,
+  "readiness_counts": {
+    "Prepared": 37,
+    "Developing": 1,
+    "Unprepared": 1
+  },
+  "by_scenario": {
+    "sc01": 25,
+    "sc02": 6,
+    "sc03": 8
+  }
+}

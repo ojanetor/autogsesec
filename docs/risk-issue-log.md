@@ -10,23 +10,23 @@ Last reviewed: 2026-11-09 (Hard Stop 5). Reviewed at the end of every sprint and
 
 | ID | Risk | Severity | Mitigation | Evidence for current rating | Status |
 |----|------|----------|-----------|-----------------------------|--------|
-| R-01 | Rubric mappings are wrong or unjustifiable | High | Startup validator; source citation for all 36 entries; independent review of all 36 entries | Review by three reviewers in progress (T2, T3, T4); author audit after November 28 | Open |
+| R-01 | Rubric mappings are wrong or unjustifiable | Low (was High) | Startup validator; independent review and author audit of all 36 entries | 36 of 36 agreed by three reviewers; author audit 36 of 36; 15 of 15 controls confirmed (v1.0.0) | Closed |
 | R-02 | Render free tier deletes local files, wiping a SQLite database | Low (was Medium) | Render Postgres connected; production refuses to start without `DATABASE_URL` | `/health` on Render reports `postgresql`; configuration test | Mitigated |
 | R-03 | Free-tier cold start breaks the 3-second requirement | Medium | Report warm and cold results separately; warm the service before demos and peer sessions | Warm: 20 of 20 under 3 s (median 0.16 s); cold runs in `evidence/benchmarks/` | Open |
 | R-04 | ATT&CK or SP 800-82 revised mid-project | Medium | Version tags stored with every session; re-audit at each hard stop | SP 800-82 Rev. 4 draft published September 2026 | Monitoring |
 | R-06 | Public deployment before CSRF protection | Low (was Medium) | CSRF on all forms; secure cookies | Live probe: form post without token returns 400 | Mitigated |
-| R-07 | Peer reviewers unavailable | Low (was High) | Four reviewers confirmed; recorded demo as fallback | Testing November 23–28 | Open |
+| R-07 | Peer reviewers unavailable | Low (was High) | Five reviewers recruited | All five completed by Dec 7 | Closed |
 | R-08 | Codespaces free hours exhausted | Low | 2-core machine; stop when idle | — | Mitigated |
 | R-09 | Scenario content misused (dual use) | Low | Conceptual content only, public MITRE and NIST sources | — | Mitigated |
 | R-10 | sc02 and sc03 not ready in time for peer testing | High | First task of Week 9; peer testing moved to Week 10 | Both merged Nov 9 (v0.4.0), eight days after the Nov 1 checkpoint | Closed |
 | R-11 | Tests pass on SQLite but fail on Postgres | Low | Every pull request runs all tests on both | Both CI jobs green since HS3 | Mitigated |
-| R-12 | Free Render Postgres expires about 30 days after creation | Low (was Medium) | Recreated November 23; export peer results to `evidence/` before expiry | New database expires about December 23, after the December 6 final | Mitigated |
+| R-12 | Free Render Postgres expires about 30 days after creation | Medium | Recreate before expiry (runbook) or move to a non-expiring free Postgres; peer results exported to `evidence/` | Current database expires about Dec 23; site to stay live until end of January | Open |
 
 ## Known Issues
 
 | ID | Issue | Severity | Action | Target | Status |
 |----|-------|----------|--------|--------|--------|
-| I-01 | All three mappings are drafts, not yet audited | Medium | Mapping audit | Nov 12 | Open |
+| I-01 | All three mappings were drafts, not yet audited | Medium | Author audit and peer review of all 36 entries; status changed to REVIEWED | v1.0.0 | Closed |
 | I-03 | Scoring engine and report were placeholders | High | Implemented and tested with known answers | HS4 | Closed |
 | I-04 | No CSRF protection on forms | Medium | Flask-WTF CSRF added | HS4 | Closed |
 | I-05 | Development SECRET_KEY fallback in code | Medium | Production refuses to start without it; confirmed on the first Render deploy | HS4 | Closed |

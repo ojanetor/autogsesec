@@ -1,0 +1,13 @@
+Case,Answers,Your ratings (dp1 / dp2 / dp3),Your points,Your rating,Expected,Match?
+Caller K1,"c, a, b",C/C/C,2+2+2=6,Prepared,"6, Prepared",Y
+Caller K2,"a, c, d",I/I/I,0+0+0=0,Unprepared,"0, Unprepared",Y
+Caller K3,"b, b, a",P/P/P,1+1+1+=3,Developing,"3, Developing",Y
+Caller K4,"c, a, c",C/C/P,2+2+1=5,Prepared,"5, Prepared",Y
+Caller K5,"d, b, b",I/P/C,0+1+2=3,Developing,"3, Developing",Y
+Caller K7,"a, a, b",I/C/C,0+2+2=4,Developing,"4, Developing",Y
+Dark K1,"b, b, b",C/C/C,2+2+2=6,Prepared,"6, Prepared",Y
+Dark K2,"a, c, a",I/I/I,0+0+0=0,Unprepared,"0, Unprepared",Y
+Dark K4,"b, b, c",C/C/P,2+2+1=5,Prepared,"5, Prepared",Y
+Dark K5,"c, a, d",I/P/I,0+1+0=1,Unprepared,"1, Unprepared",Y
+Dark K6,"d, d, b",P/I/C,1+0+2=3,Developing,"3, Developing",Y
+Dark K7,"b, a, a",C/P/I,2+1+0=3,Developing,"3, Developing",Y

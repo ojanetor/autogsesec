@@ -1,0 +1,12 @@
+tester,session,scenario_id,started_utc,completed,pre_understanding,post_understanding,understanding_change,usefulness,earned,possible,percent,readiness
+T3,3ba92125,sc03,2026-12-02T05:42:51+00:00,True,1,3,2,3,6,6,100.0,Prepared
+T3,f2eea129,sc01,2026-12-02T05:45:36+00:00,True,1,3,2,3,4,6,66.7,Developing
+T5,d9cbd9fa,sc01,2026-12-02T16:52:30+00:00,True,3,,,,6,6,100.0,Prepared
+T5,5d2ede28,sc02,2026-12-02T16:56:07+00:00,True,5,5,0,3,6,6,100.0,Prepared
+T2,bec54895,sc01,2026-12-03T01:41:46+00:00,True,1,3,2,5,5,6,83.3,Prepared
+T2,5f8ac8d1,sc02,2026-12-03T01:43:24+00:00,True,5,,,,6,6,100.0,Prepared
+T2,3af9b05a,sc03,2026-12-03T01:44:37+00:00,True,3,5,2,5,6,6,100.0,Prepared
+T1,d311a2c9,sc01,2026-12-04T01:54:06+00:00,True,5,5,0,5,6,6,100.0,Prepared
+T1,d6f106b9,sc02,2026-12-04T01:58:56+00:00,True,5,5,0,5,6,6,100.0,Prepared
+T4,a30c10fd,sc01,2026-12-07T23:26:06+00:00,True,4,5,1,5,6,6,100.0,Prepared
+T4,ee25d3ea,sc03,2026-12-07T23:29:43+00:00,True,4,5,1,5,6,6,100.0,Prepared

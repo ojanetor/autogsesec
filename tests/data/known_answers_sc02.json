@@ -1,5 +1,5 @@
 {
-  "description": "Known-answer cases for sc02. Each expected value was worked out by hand from data/mappings/sc02_social_engineering.json (2 points correct, 1 partial, 0 incorrect; Prepared >= 80%, Developing >= 50%; each control recommended once, at its earliest timeline).",
+  "description": "Known-answer cases for sc02. Each expected value was worked out by hand (all cases match; evidence/peer-testing/hand-checks.csv) from data/mappings/sc02_social_engineering.json (2 points correct, 1 partial, 0 incorrect; Prepared >= 80%, Developing >= 50%; each control recommended once, at its earliest timeline).",
   "scenario_id": "sc02",
   "cases": [
     {

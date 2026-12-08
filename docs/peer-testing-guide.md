@@ -1,5 +1,7 @@
 # AutoGSESec Peer Testing Guide
 
+> **Note (December 2026):** Testing is complete. Answers were collected through a Google Form instead of message replies, still by tester ID only. A fifth reviewer (T5, a practicing engineer) joined and completed two scenarios (T1 guide) without the rubric check. Results: `evidence/peer-testing/README.md`.
+
 Thank you for testing AutoGSESec. It takes about **20 minutes**, and you need only a web browser.
 
 **Testing window:** now until **Saturday, November 28, 2026**.
